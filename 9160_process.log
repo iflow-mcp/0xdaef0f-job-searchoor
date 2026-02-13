@@ -1,0 +1,8 @@
+[Fri Feb 13 04:49:55 UTC 2026] [START] 开始处理项目 https://github.com/0xDAEF0F/job-searchoor
+[Fri Feb 13 04:49:55 UTC 2026] [INFO] 项目类型：Node.js + TypeScript
+[Fri Feb 13 04:49:55 UTC 2026] [INFO] MCP框架：FastMCP v1.21.0
+[Fri Feb 13 04:49:55 UTC 2026] [INFO] 传输协议：stdio
+[Fri Feb 13 04:49:55 UTC 2026] [INFO] 工具数量：1个 (get_jobs)
+[Fri Feb 13 04:49:55 UTC 2026] [INFO] 项目状态：活跃，非SKILL项目，非MCP代理服务
+[Fri Feb 13 04:53:03 UTC 2026] [SUCCESS] 本地测试成功：获取到1个工具 (get_jobs)
+[Fri Feb 13 04:53:03 UTC 2026] [INFO] 工具参数：sinceWhen, excludeKeywords, isRemote, keywords
